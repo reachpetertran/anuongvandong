@@ -1,3 +1,4 @@
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(__file__)); import hinh_nen
 """Sinh trang tĩnh anuongvandong.com (tiếng Việt ở /, tiếng Anh ở /en/).
 
     python3 _build/build.py            # bản công khai -> public/ (chỉ bài status: published)
@@ -406,6 +407,7 @@ def build(out, preview):
         + (f'<a class="btn" href="{mau.url}">Đọc bài mẫu: Muối</a>' if mau else '') +
         '</div></div><img src="/assets/logo/anuongvandong-logo.svg" alt="Logo Ăn Uống Vận Động" width="260" '
         'height="278"></section>'
+        + hinh_nen.anuongvandong() +
         '<h2>Năm trụ</h2><div class="grid">' + the_tru(False) + '</div>'
         '<div class="box"><h2>Site này làm gì</h2><ul><li>Chuyển hướng dẫn chính thức và nghiên cứu có bình duyệt '
         'thành bài ngắn, dễ đọc trên điện thoại.</li><li>Pha 1: người lớn 18–64 tuổi và các phương pháp tối giản. '
