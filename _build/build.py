@@ -470,7 +470,30 @@ def build(out, preview):
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{homnay}</lastmod></url>\n' for u in sorted(da_co))
                 + '</urlset>\n')
+    ghi_lessons_json(out, dang)
     return dang
+
+
+def ghi_lessons_json(out, dang):
+    """Danh sách trang theo định dạng chung v1 (như daynentang, tamhonkhoe, tienganhcanban).
+    Chỉ trang tiếng Việt đã published. App hocsauonha dùng file này để kiểm link, không phải đoán URL."""
+    import json
+    bai = []
+    for b in sorted(dang, key=lambda x: x.url or ''):
+        if b.lang != 'vi' or not b.published or b.loai not in ('bai', 'tuoi', 'trang'):
+            continue
+        x = dict(id=b.slug, khoa=b.meta.get('pillar') or b.loai, loai=b.loai, tieu_de=str(b.title),
+                 mo_ta=str(b.meta.get('short', '')), url=SITE + b.url)
+        if b.meta.get('age_groups'):
+            x['tuoi'] = [str(t) for t in b.meta['age_groups']]
+        if b.meta.get('checked'):
+            x['kiem_ngay'] = str(b.meta['checked'])
+        if b.cap and b.cap.published:
+            x['url_en'] = SITE + b.cap.url
+        bai.append(x)
+    d = dict(phien_ban='v1', site='anuongvandong.com', giay_phep=GIAY_PHEP[0], so_bai=len(bai), bai=bai)
+    with open(os.path.join(out, 'lessons.json'), 'w', encoding='utf-8') as f:
+        json.dump(d, f, ensure_ascii=False, indent=1)
 
 
 def main():

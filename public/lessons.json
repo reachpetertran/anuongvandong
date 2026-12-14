@@ -1,0 +1,559 @@
+{
+ "phien_ban": "v1",
+ "site": "anuongvandong.com",
+ "giay_phep": "CC BY 4.0",
+ "so_bai": 44,
+ "bai": [
+  {
+   "id": "caffeine",
+   "khoa": "an-uong",
+   "loai": "bai",
+   "tieu_de": "Caffeine: cà phê, trà, nước tăng lực",
+   "mo_ta": "Châu Âu, Mỹ, Anh lấy mốc khoảng 400 mg caffeine/ngày cho người lớn khỏe. Úc không đặt mức an toàn chính thức. Việt Nam chưa có số mg cho người lớn. Cách tự đếm và khi nào nên bớt.",
+   "url": "https://anuongvandong.com/an-uong/caffeine/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/eating/caffeine/"
+  },
+  {
+   "id": "dam",
+   "khoa": "an-uong",
+   "loai": "bai",
+   "tieu_de": "Chất đạm: các chuẩn nói khác nhau thế nào",
+   "mo_ta": "WHO, Úc, Anh khuyên khoảng 0,75–0,83 g đạm/kg cân nặng mỗi ngày; Mỹ 2025–2030 nâng lên 1,2–1,6 g/kg và đang bị tranh cãi. Bộ Y tế khuyên ăn cá, thịt gia cầm, các loại hạt, hạn chế thịt đỏ.",
+   "url": "https://anuongvandong.com/an-uong/dam/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/eating/protein/"
+  },
+  {
+   "id": "dia-an",
+   "khoa": "an-uong",
+   "loai": "bai",
+   "tieu_de": "Đĩa ăn và tháp dinh dưỡng",
+   "mo_ta": "Tháp dinh dưỡng cho người trưởng thành của Viện Dinh dưỡng (2025): mỗi ngày nên ăn bao nhiêu 'đơn vị' của từng nhóm thực phẩm, và các nước khác vẽ bữa ăn lành mạnh ra sao.",
+   "url": "https://anuongvandong.com/an-uong/dia-an/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/eating/plate-and-pyramid/"
+  },
+  {
+   "id": "duong-tu-do",
+   "khoa": "an-uong",
+   "loai": "bai",
+   "tieu_de": "Đường tự do và đồ uống có đường",
+   "mo_ta": "Đường tự do là đường thêm vào và đường trong nước ép, mật ong. WHO khuyên dưới 10% năng lượng, tốt hơn dưới 5%. Cách nhận ra và cắt giảm.",
+   "url": "https://anuongvandong.com/an-uong/duong-tu-do/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-24",
+   "url_en": "https://anuongvandong.com/en/eating/free-sugars/"
+  },
+  {
+   "id": "muoi",
+   "khoa": "an-uong",
+   "loai": "bai",
+   "tieu_de": "Muối: ăn mặn kiểu Việt và cách giảm",
+   "mo_ta": "Người Việt ăn khoảng 8 g muối mỗi ngày, cao hơn mức WHO khuyến nghị. Cách đọc nhãn natri và 4 bước giảm muối trong bữa ăn gia đình.",
+   "url": "https://anuongvandong.com/an-uong/muoi/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-24",
+   "url_en": "https://anuongvandong.com/en/eating/salt/"
+  },
+  {
+   "id": "nuoc",
+   "khoa": "an-uong",
+   "loai": "bai",
+   "tieu_de": "Uống nước",
+   "mo_ta": "Bộ Y tế khuyên uống đủ nước mỗi ngày nhưng không ghi số lít. Mỹ, Úc, Anh đưa ra con số khác nhau vì cách tính khác nhau. Cách tự kiểm tra đã uống đủ chưa.",
+   "url": "https://anuongvandong.com/an-uong/nuoc/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/eating/water/"
+  },
+  {
+   "id": "ruou-bia",
+   "khoa": "an-uong",
+   "loai": "bai",
+   "tieu_de": "Rượu bia",
+   "mo_ta": "WHO: không có mức uống rượu bia nào an toàn cho sức khỏe. Úc, Anh vẫn đặt mức giới hạn để giảm rủi ro; Mỹ bỏ con số. Việt Nam cấm lái xe khi có nồng độ cồn và cấm người dưới 18 tuổi uống.",
+   "url": "https://anuongvandong.com/an-uong/ruou-bia/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/eating/alcohol/"
+  },
+  {
+   "id": "sieu-che-bien",
+   "khoa": "an-uong",
+   "loai": "bai",
+   "tieu_de": "Thực phẩm siêu chế biến",
+   "mo_ta": "Ăn nhiều thực phẩm siêu chế biến liên quan với nhiều bệnh mạn tính, nhưng bằng chứng chủ yếu là quan sát và chưa có định nghĩa thống nhất. Các chuẩn nói gì, và cách giảm trong bữa ăn kiểu Việt.",
+   "url": "https://anuongvandong.com/an-uong/sieu-che-bien/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/eating/ultra-processed-foods/"
+  },
+  {
+   "id": "bat-dau-o-day",
+   "khoa": "trang",
+   "loai": "trang",
+   "tieu_de": "Bắt đầu ở đây",
+   "mo_ta": "Site này là gì, không là gì, cách đọc nhãn bằng chứng, và phân biệt “liên quan” với “nhân quả”.",
+   "url": "https://anuongvandong.com/bat-dau/",
+   "url_en": "https://anuongvandong.com/en/start-here/"
+  },
+  {
+   "id": "doc-bang-chung",
+   "khoa": "bat-dau",
+   "loai": "bai",
+   "tieu_de": "Đọc bằng chứng: RCT, meta-analysis, nghiên cứu quan sát",
+   "mo_ta": "Vì sao site viết 'liên quan với' mà không viết 'làm giảm'. Các loại nghiên cứu hay gặp, bốn mức chắc chắn của bằng chứng, và 5 câu hỏi khi đọc tin sức khỏe.",
+   "url": "https://anuongvandong.com/bat-dau/doc-bang-chung/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/start-here/reading-evidence/"
+  },
+  {
+   "id": "ngo-nhan-detox",
+   "khoa": "hieu-dung",
+   "loai": "bai",
+   "tieu_de": "Ngộ nhận: “Detox bằng nước ép”",
+   "mo_ta": "Gan, thận, ruột, phổi, da đã làm việc loại bỏ chất thải mỗi ngày. Chưa có bằng chứng thuyết phục rằng chế độ 'detox' giúp làm sạch cơ thể hay giảm cân lâu dài.",
+   "url": "https://anuongvandong.com/hieu-dung/ngo-nhan-detox/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/myths/juice-detox/"
+  },
+  {
+   "id": "ngo-nhan-muoi",
+   "khoa": "hieu-dung",
+   "loai": "bai",
+   "tieu_de": "Ngộ nhận: “Ăn nhạt chỉ là bớt muối hạt”",
+   "mo_ta": "Ở Việt Nam, phần lớn natri đến từ gia vị nêm khi nấu và chấm khi ăn – nước mắm, bột canh, hạt nêm – chứ không chỉ từ muối hạt.",
+   "url": "https://anuongvandong.com/hieu-dung/ngo-nhan-muoi/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/myths/less-salt/"
+  },
+  {
+   "id": "ngo-nhan-nhin-an",
+   "khoa": "hieu-dung",
+   "loai": "bai",
+   "tieu_de": "Ngộ nhận: “Nhịn ăn gián đoạn giảm cân tốt hơn ăn kiêng thường”",
+   "mo_ta": "Hai tổng quan lớn (BMJ 2025, Cochrane 2026) cho thấy nhịn ăn gián đoạn giảm cân tương đương các cách ăn kiêng thông thường, không vượt trội.",
+   "url": "https://anuongvandong.com/hieu-dung/ngo-nhan-nhin-an/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/myths/intermittent-fasting/"
+  },
+  {
+   "id": "mien-tru",
+   "khoa": "trang",
+   "loai": "trang",
+   "tieu_de": "Miễn trừ trách nhiệm",
+   "mo_ta": "Nội dung giáo dục, không thay lời khuyên y tế cá nhân.",
+   "url": "https://anuongvandong.com/mien-tru/",
+   "url_en": "https://anuongvandong.com/en/disclaimer/"
+  },
+  {
+   "id": "gio-ngu",
+   "khoa": "ngu-nghi",
+   "loai": "bai",
+   "tieu_de": "Ngủ bao nhiêu giờ là đủ",
+   "mo_ta": "Người lớn nên ngủ từ 7 giờ trở lên mỗi đêm, giờ ngủ và giờ dậy đều đặn. Cách tính khung giờ ngủ và 5 thói quen giúp ngủ.",
+   "url": "https://anuongvandong.com/ngu-nghi/gio-ngu/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-24",
+   "url_en": "https://anuongvandong.com/en/sleep/how-much-sleep/"
+  },
+  {
+   "id": "mat-ngu-man-tinh",
+   "khoa": "ngu-nghi",
+   "loai": "bai",
+   "tieu_de": "Dấu hiệu mất ngủ mạn tính",
+   "mo_ta": "Khó ngủ ít nhất 3 đêm mỗi tuần, kéo dài từ 3 tháng, làm ảnh hưởng ban ngày: đó là mốc các chuẩn dùng cho mất ngủ mạn tính. Điều trị đầu tay là CBT-I, không phải thuốc ngủ.",
+   "url": "https://anuongvandong.com/ngu-nghi/mat-ngu-man-tinh/",
+   "tuoi": [
+    "18-39",
+    "40-64",
+    "65+"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/sleep/chronic-insomnia/"
+  },
+  {
+   "id": "ve-sinh-giac-ngu",
+   "khoa": "ngu-nghi",
+   "loai": "bai",
+   "tieu_de": "Thói quen giúp ngủ",
+   "mo_ta": "Giờ dậy cố định, ngừng cà phê sớm, tránh rượu và màn hình trước khi ngủ, không nằm trằn trọc quá lâu. Thói quen tốt giúp ích, nhưng không đủ để chữa mất ngủ mạn tính.",
+   "url": "https://anuongvandong.com/ngu-nghi/ve-sinh-giac-ngu/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/sleep/sleep-habits/"
+  },
+  {
+   "id": "nguon-va-cap-nhat",
+   "khoa": "trang",
+   "loai": "trang",
+   "tieu_de": "Nguồn và cách biên tập",
+   "mo_ta": "Site lấy số liệu từ đâu, gắn nhãn thế nào, cập nhật khi nào, giấy phép nội dung.",
+   "url": "https://anuongvandong.com/nguon-va-cap-nhat/",
+   "url_en": "https://anuongvandong.com/en/sources-and-updates/"
+  },
+  {
+   "id": "7000-buoc-vilpa",
+   "khoa": "phuong-phap",
+   "loai": "bai",
+   "tieu_de": "7.000 bước và VILPA",
+   "mo_ta": "Hai cách vận động tối giản: đi khoảng 7.000 bước mỗi ngày, và vài lượt 1–2 phút gắng sức trong sinh hoạt. Bằng chứng là quan sát.",
+   "url": "https://anuongvandong.com/phuong-phap/7000-buoc-vilpa/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-24",
+   "url_en": "https://anuongvandong.com/en/methods/7000-steps-vilpa/"
+  },
+  {
+   "id": "an-dua-tren-thuc-vat",
+   "khoa": "phuong-phap",
+   "loai": "bai",
+   "tieu_de": "Ăn dựa trên thực vật",
+   "mo_ta": "Ăn nhiều rau, đậu, hạt, ngũ cốc nguyên hạt được mọi chuẩn khuyến khích. Ăn chay, ăn thuần chay có thể đủ chất nếu lên kế hoạch tốt; người ăn thuần chay cần nguồn vitamin B12 đáng tin cậy.",
+   "url": "https://anuongvandong.com/phuong-phap/an-dua-tren-thuc-vat/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/methods/plant-based-eating/"
+  },
+  {
+   "id": "ngu-tho-thien-toi-gian",
+   "khoa": "phuong-phap",
+   "loai": "bai",
+   "tieu_de": "Ngủ – thở – thiền tối giản",
+   "mo_ta": "Ba việc nhỏ mỗi ngày: giữ giờ dậy cố định, thở chậm 5 phút, chánh niệm 10 phút. Mỗi việc có mức bằng chứng khác nhau và có người không nên áp dụng.",
+   "url": "https://anuongvandong.com/phuong-phap/ngu-tho-thien-toi-gian/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/methods/minimal-sleep-breathing-meditation/"
+  },
+  {
+   "id": "nhin-an-gian-doan",
+   "khoa": "phuong-phap",
+   "loai": "bai",
+   "tieu_de": "Nhịn ăn gián đoạn (16:8, 5:2…)",
+   "mo_ta": "Nhịn ăn gián đoạn giảm cân tương đương ăn kiêng thông thường, không vượt trội. Không phù hợp với nhiều nhóm người. Nếu muốn thử: bắt đầu nhẹ, ăn đủ chất trong khung giờ ăn.",
+   "url": "https://anuongvandong.com/phuong-phap/nhin-an-gian-doan/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/methods/intermittent-fasting/"
+  },
+  {
+   "id": "rieng-tu",
+   "khoa": "trang",
+   "loai": "trang",
+   "tieu_de": "Quyền riêng tư",
+   "mo_ta": "Site không cookie, không đăng nhập, không công cụ theo dõi, không thu thông tin sức khỏe.",
+   "url": "https://anuongvandong.com/rieng-tu/",
+   "url_en": "https://anuongvandong.com/en/privacy/"
+  },
+  {
+   "id": "cang-thang",
+   "khoa": "tam-sinh-ly",
+   "loai": "bai",
+   "tieu_de": "Căng thẳng",
+   "mo_ta": "Ai cũng có lúc căng thẳng. Một ít căng thẳng giúp ta làm việc; quá nhiều và quá lâu thì hại sức khỏe. Dấu hiệu nhận biết, những việc tự làm được, và khi nào cần tìm trợ giúp.",
+   "url": "https://anuongvandong.com/tam-sinh-ly/cang-thang/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/life-stages/stress/"
+  },
+  {
+   "id": "dau-thi",
+   "khoa": "tam-sinh-ly",
+   "loai": "bai",
+   "tieu_de": "Tuổi dậy thì",
+   "mo_ta": "Dậy thì thường bắt đầu trong khoảng 8–13 tuổi ở nữ, 9–14 tuổi ở nam, mỗi trẻ một nhịp. Khi nào là sớm hay muộn cần đi khám, cha mẹ nói chuyện với con thế nào, và các dấu hiệu tâm lý cần để ý.",
+   "url": "https://anuongvandong.com/tam-sinh-ly/dau-thi/",
+   "tuoi": [
+    "6-11",
+    "12-17"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/life-stages/puberty/"
+  },
+  {
+   "id": "lao-hoa",
+   "khoa": "tam-sinh-ly",
+   "loai": "bai",
+   "tieu_de": "Lão hóa khỏe",
+   "mo_ta": "WHO coi lão hóa khỏe là giữ được khả năng làm những việc mình coi trọng. Những gì cần để ý khi lớn tuổi: đi lại, trí nhớ, nghe, nhìn, ăn uống, tâm trạng, té ngã, và kết nối xã hội.",
+   "url": "https://anuongvandong.com/tam-sinh-ly/lao-hoa/",
+   "tuoi": [
+    "40-64",
+    "65+"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/life-stages/healthy-ageing/"
+  },
+  {
+   "id": "man-duc",
+   "khoa": "tam-sinh-ly",
+   "loai": "bai",
+   "tieu_de": "Mãn dục nam",
+   "mo_ta": "Testosterone ở nam giảm dần khoảng 1% mỗi năm, không tụt đột ngột như mãn kinh. Triệu chứng tuổi trung niên thường do lối sống, căng thẳng, bệnh khác. Testosterone chỉ dùng khi đã xét nghiệm xác nhận thiếu.",
+   "url": "https://anuongvandong.com/tam-sinh-ly/man-duc/",
+   "tuoi": [
+    "40-64",
+    "65+"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/life-stages/andropause/"
+  },
+  {
+   "id": "man-kinh",
+   "khoa": "tam-sinh-ly",
+   "loai": "bai",
+   "tieu_de": "Mãn kinh",
+   "mo_ta": "Mãn kinh thường đến trong khoảng 45–55 tuổi. Các triệu chứng hay gặp, những gì giúp được, các chuẩn nói gì về liệu pháp hormone, và khi nào cần gặp bác sĩ.",
+   "url": "https://anuongvandong.com/tam-sinh-ly/man-kinh/",
+   "tuoi": [
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/life-stages/menopause/"
+  },
+  {
+   "id": "thien-10-phut",
+   "khoa": "thien",
+   "loai": "bai",
+   "tieu_de": "Chánh niệm hơi thở 10 phút",
+   "mo_ta": "Bài chánh niệm thế tục 10 phút cho người lớn khỏe: chú ý hơi thở, nhận ra khi tâm trí đi lạc, nhẹ nhàng quay lại. Kèm 4 dấu hiệu cần dừng tập.",
+   "url": "https://anuongvandong.com/thien/thien-10-phut/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-24",
+   "url_en": "https://anuongvandong.com/en/meditation/ten-minute-breath-awareness/"
+  },
+  {
+   "id": "tho-cham",
+   "khoa": "tho",
+   "loai": "bai",
+   "tieu_de": "Thở chậm 5 phút",
+   "mo_ta": "Bài thở chậm khoảng 6 nhịp mỗi phút, 5 phút mỗi ngày. Bằng chứng cho thấy giảm căng thẳng mức nhỏ – vừa và hạ huyết áp tức thời; chưa rõ hiệu quả lâu dài.",
+   "url": "https://anuongvandong.com/tho/tho-cham/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-24",
+   "url_en": "https://anuongvandong.com/en/breathing/slow-breathing/"
+  },
+  {
+   "id": "tim-tro-giup",
+   "khoa": "trang",
+   "loai": "trang",
+   "tieu_de": "Tìm trợ giúp",
+   "mo_ta": "Số điện thoại cấp cứu và hỗ trợ: số nhà nước đã kiểm tra, và một đường dây cộng đồng về sức khỏe tâm thần.",
+   "url": "https://anuongvandong.com/tim-tro-giup/",
+   "url_en": "https://anuongvandong.com/en/find-help/"
+  },
+  {
+   "id": "an-dam",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Ăn dặm (6–11 tháng)",
+   "mo_ta": "Dành cho cha mẹ có con 6–11 tháng: bắt đầu ăn dặm lúc 6 tháng và tiếp tục bú mẹ, đa dạng thức ăn, không thêm muối đường, không mật ong, phòng hóc nghẹn, giờ ngủ và vận động.",
+   "url": "https://anuongvandong.com/tuoi/an-dam/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/starting-solids/"
+  },
+  {
+   "id": "cao-tuoi",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Cao tuổi (từ 65 tuổi)",
+   "mo_ta": "Người cao tuổi ăn, vận động, ngủ thế nào theo các chuẩn: tháp dinh dưỡng riêng của Viện Dinh dưỡng, bài thăng bằng ít nhất 3 ngày/tuần, ngủ 7–8 giờ, và vì sao phòng té ngã là ưu tiên.",
+   "url": "https://anuongvandong.com/tuoi/cao-tuoi/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/older-adults/"
+  },
+  {
+   "id": "mam-non",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Mầm non (3–5 tuổi)",
+   "mo_ta": "Dành cho cha mẹ có con 3–5 tuổi: trẻ cần vận động ít nhất 180 phút mỗi ngày, xem màn hình không quá 1 giờ, ngủ 10–13 giờ, và ăn theo tháp dinh dưỡng riêng của Viện Dinh dưỡng.",
+   "url": "https://anuongvandong.com/tuoi/mam-non/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/preschool/"
+  },
+  {
+   "id": "mang-thai-cho-bu",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Mang thai và cho con bú",
+   "mo_ta": "Tháp dinh dưỡng riêng cho từng giai đoạn thai kỳ và khi cho con bú, mức vận động khuyến nghị, đồ ăn uống cần tránh, và các dấu hiệu cần đi khám ngay.",
+   "url": "https://anuongvandong.com/tuoi/mang-thai-cho-bu/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/pregnancy-breastfeeding/"
+  },
+  {
+   "id": "nhu-nhi",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Nhũ nhi (0 – dưới 6 tháng)",
+   "mo_ta": "Dành cho cha mẹ có con dưới 6 tháng: bú mẹ sớm và bú mẹ hoàn toàn, ngủ an toàn nằm ngửa, giờ ngủ theo tuổi, nằm sấp khi thức, và các dấu hiệu cần đưa trẻ đi khám ngay.",
+   "url": "https://anuongvandong.com/tuoi/nhu-nhi/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/young-infants/"
+  },
+  {
+   "id": "tieu-hoc",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Tiểu học (6–11 tuổi)",
+   "mo_ta": "Dành cho cha mẹ có con 6–11 tuổi: trung bình ít nhất 60 phút vận động vừa–mạnh mỗi ngày, 3 ngày/tuần có hoạt động mạnh và tăng cơ – xương, ngủ 9–12 giờ, màn hình giải trí không quá 2 giờ, và tháp dinh dưỡng cho trẻ 6–11 tuổi.",
+   "url": "https://anuongvandong.com/tuoi/tieu-hoc/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/primary-school/"
+  },
+  {
+   "id": "tre-nho",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Trẻ nhỏ (1–2 tuổi)",
+   "mo_ta": "Dành cho cha mẹ có con 1–2 tuổi: vận động ít nhất 180 phút mỗi ngày, màn hình theo tuổi, ngủ 11–14 giờ, tiếp tục bú mẹ, ăn cùng gia đình nhưng nêm nhạt, tránh đồ uống có đường.",
+   "url": "https://anuongvandong.com/tuoi/tre-nho/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/toddlers/"
+  },
+  {
+   "id": "trung-nien",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Trung niên (40–64 tuổi)",
+   "mo_ta": "Mọi bài của site dành cho người 40–64 tuổi, xếp theo trụ. Các chuẩn chia tuổi thế nào, các mốc khám sàng lọc theo từng nước, và vì sao tuổi này cần giữ cơ, giữ xương, tập thăng bằng.",
+   "url": "https://anuongvandong.com/tuoi/trung-nien/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/middle-age/"
+  },
+  {
+   "id": "truong-thanh-tre",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Trưởng thành trẻ (18–39 tuổi)",
+   "mo_ta": "Mọi bài của site dành cho người 18–39 tuổi, xếp theo 5 trụ. Các chuẩn chia tuổi thế nào, liều tối thiểu mỗi ngày, và những điểm riêng của tuổi này.",
+   "url": "https://anuongvandong.com/tuoi/truong-thanh-tre/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/young-adults/"
+  },
+  {
+   "id": "vi-thanh-nien",
+   "khoa": "tuoi",
+   "loai": "tuoi",
+   "tieu_de": "Vị thành niên (12–17 tuổi)",
+   "mo_ta": "Dành cho thanh thiếu niên 12–17 tuổi và cha mẹ: vận động trung bình 60 phút mỗi ngày, ngủ 8–10 giờ, màn hình giải trí không quá 2 giờ, hai tháp dinh dưỡng 12–14 và 15–17 tuổi, không rượu bia, không nước tăng lực.",
+   "url": "https://anuongvandong.com/tuoi/vi-thanh-nien/",
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/age/teenagers/"
+  },
+  {
+   "id": "ngoi-lau",
+   "khoa": "van-dong",
+   "loai": "bai",
+   "tieu_de": "Ngồi lâu và cách ngắt quãng",
+   "mo_ta": "Mọi chuẩn đều khuyên ngồi ít lại và ngắt quãng thời gian ngồi. Chưa chuẩn nào đặt ngưỡng giờ ngồi an toàn cho người khỏe. Cách đứng dậy, đi lại trong ngày làm việc.",
+   "url": "https://anuongvandong.com/van-dong/ngoi-lau/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/movement/sitting-less/"
+  },
+  {
+   "id": "phut-van-dong",
+   "khoa": "van-dong",
+   "loai": "bai",
+   "tieu_de": "Bao nhiêu phút vận động mỗi tuần",
+   "mo_ta": "Bộ Y tế, WHO, Mỹ, Úc, Anh cùng một khung: 150–300 phút vận động vừa mỗi tuần và 2 buổi tập cơ. Cách tự lập lịch tuần.",
+   "url": "https://anuongvandong.com/van-dong/phut-van-dong/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/movement/active-minutes/"
+  },
+  {
+   "id": "suc-manh-thang-bang",
+   "khoa": "van-dong",
+   "loai": "bai",
+   "tieu_de": "Sức mạnh và thăng bằng",
+   "mo_ta": "Mọi chuẩn đều khuyên tập cơ ít nhất 2 ngày mỗi tuần. Úc khuyên thêm bài thăng bằng 3 ngày/tuần cho cả người 18–64. Bài tập tại nhà không cần dụng cụ.",
+   "url": "https://anuongvandong.com/van-dong/suc-manh-thang-bang/",
+   "tuoi": [
+    "18-39",
+    "40-64"
+   ],
+   "kiem_ngay": "2026-11-25",
+   "url_en": "https://anuongvandong.com/en/movement/strength-balance/"
+  }
+ ]
+}
