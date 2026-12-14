@@ -150,7 +150,7 @@
   function markLinks(root) {
     (root || document).querySelectorAll("main a[href]").forEach(function (a) {
       if (a.closest(".ab-crs,.ab-pn,.ab-card,.ab-tabs") || a.dataset.ck) return;
-      var k = keyOf(a.href), it = k && (BYURL[k] || CH[k]);
+      var k = keyOf(typeof a.href === "string" ? a.href : new URL(a.getAttribute("href"), location.href).href), it = k && (BYURL[k] || CH[k]);
       if (!it) return;
       a.dataset.ck = 1;
       if (S.done[it.key || k]) (a.querySelector("b") || a).insertAdjacentHTML("beforeend", ' <span class="ab-done" aria-label="' + T.isdone + '">✓</span>');

@@ -112,3 +112,52 @@ html[data-theme="dark"] .lead{color:var(--ink)}
 html[data-theme="dark"] .change,html[data-theme="dark"] .ab-tr{border-color:#5a4a22}
 html[data-theme="dark"] .hero-badge,html[data-theme="dark"] .ab-bimg{filter:brightness(.92)}
 html[data-theme="dark"] .ab-b.pri{color:#12161c}
+
+/* ===== Khung app theo hệ Nền (14/12/2026) =====
+   Website đã chuyển sang Nền: thanh trên, thanh tab, bảng cài đặt, thẻ của app dùng token Nền (--c-*, --vien, --bong, --bo).
+   Chữ đọc dùng font của site (Be Vietnam Pro), không ép font có chân nữa. */
+:root{--read:var(--f-body);--ui:var(--f-body)}
+html{background:var(--c-ground)}
+main p,main li,main blockquote,main td{font-family:var(--f-body)}
+.ab-top{background:var(--c-surface);color:var(--c-ink);border-bottom:var(--vien) solid var(--c-line);box-shadow:none}
+.ab-brand{color:var(--c-ink);font-family:var(--f-title);font-weight:800;font-size:19px}
+.ab-brand img{border:2px solid var(--c-line);border-radius:9px;background:#fff}
+.ab-btn{color:var(--c-ink);font-family:var(--f-title);font-weight:800}
+.ab-btn:active{background:var(--sun-100)}
+.ab-sos{background:var(--coral-500);color:#fff;border:var(--vien) solid var(--c-line);box-shadow:0 3px 0 var(--c-line);height:38px}
+.ab-sos:active{transform:translateY(3px);box-shadow:none;background:var(--coral-500)}
+.ab-tabs{background:var(--c-surface);border-top:var(--vien) solid var(--c-line)}
+.ab-tab{color:var(--c-muted);font-family:var(--f-body)}
+.ab-tab[aria-current]{color:var(--c-ink);font-weight:800}
+.ab-tab[aria-current] svg{background:var(--c-accent);color:var(--navy-900)}
+.ab-panel{background:var(--c-surface);color:var(--c-ink);border:var(--vien) solid var(--c-line);border-bottom:0;border-radius:var(--bo-lon) var(--bo-lon) 0 0}
+.ab-panel h3{font-family:var(--f-title)}
+.ab-row>b{color:var(--c-muted)}
+.ab-seg button{border:2px solid var(--c-line);background:var(--c-surface);color:var(--c-ink);border-radius:999px;font-family:var(--f-body)}
+.ab-seg button[aria-pressed="true"]{border-color:var(--c-line);background:var(--c-accent);color:var(--navy-900);font-weight:800}
+.ab-crs,.ab-pn a,.ab-card{background:var(--c-surface);color:var(--c-ink);border:var(--vien) solid var(--c-line);border-radius:var(--bo);box-shadow:0 var(--bong) 0 var(--c-line)}
+.ab-crs{color:var(--c-muted)}
+.ab-crs b,.ab-card h3{color:var(--c-ink);font-family:var(--f-title)}
+.ab-pn a small{color:var(--c-muted)}
+.ab-bar{height:12px;background:var(--sky-100);border:2px solid var(--c-line)}
+.ab-bar i{background:var(--c-ok)}
+.ab-b{border:var(--vien) solid var(--c-line);background:var(--c-surface);color:var(--c-ink);box-shadow:0 3px 0 var(--c-line);font-family:var(--f-title);font-weight:800}
+.ab-b:active{transform:translateY(3px);box-shadow:none}
+.ab-b.pri{background:var(--c-action);color:var(--c-on-action)}
+.ab-b.on{background:var(--c-ok);border-color:var(--c-line);color:#fff}
+.ab-b.warn{border-color:var(--coral-700);color:var(--coral-700)}
+.ab-b.warn.arm{background:var(--coral-700);color:#fff}
+.ab-note textarea,.ab-search{border:2px solid var(--c-line);border-radius:var(--bo-nho);background:var(--c-surface);color:var(--c-ink);font-family:var(--f-body)}
+.ab-week span{color:var(--c-muted);font-family:var(--f-body)}
+.ab-week span i{background:var(--sky-100);border:2px solid var(--c-line)}
+.ab-week span.y i{background:var(--c-ok)}
+.ab-list li{border-bottom:2px dashed var(--slate-300)}
+.ab-res mark{background:var(--sun-100)}
+.ab-done{color:var(--c-ok)}
+/* Nền tối trong app: site chỉ có nền sáng, nên app tự đổi token Nền khi chọn Tối */
+html:root[data-theme="dark"]{--c-ground:#121a2e;--c-surface:#1b2540;--c-ink:#eef2fb;--c-muted:#a9b4cc;--c-line:#0a0f1c;--c-action:var(--sun-500);--c-on-action:#1f2a48;
+  --coral-100:#4a2230;--sun-100:#4a3c10;--teal-100:#123f38;--sky-100:#16223c;--grass-100:#22381a;--plum-100:#33264a;--orange-100:#47301a}
+html[data-theme="dark"] body{background:var(--c-ground);color:var(--c-ink)}
+html:root[data-theme="dark"]{--m2:#2c3a1e}
+html[data-theme="dark"] :is(.sum,blockquote,th,footer){background:var(--c-surface);color:var(--c-ink)}
+.ab-crs{margin-bottom:14px}
